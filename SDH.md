@@ -79,3 +79,10 @@ PDH系统通过将多个基群信号进行时分复用，可以实现更高的�
 ‎
 
 需要注意的是，PDH系统的一个主要缺点是各级信号之间的复用和解复用过程比较复杂，这在一定程度上限制了其在现代电信网络中的应用。现在，PDH系统已经逐渐被更先进的SDH（Synchronous Digital Hierarchy）和OTN（Optical Transport Network）系统所取代。
+
+## 3.1 SDH基本复用单元
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/18e14d19-c720-4b6a-a4aa-00e2cb596dfc)
+
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/b9b348c8-7361-462a-8bd6-05ec25f2896c)
