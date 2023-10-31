@@ -46,3 +46,11 @@ STM-1是SDH（Synchronous Digital Hierarchy）中的一个基本传输速率等�
 在实际应用中，STM-1和E1可以通过SDH网络设备进行互连。例如，可以使用STM-1的VC（Virtual Container）来封装E1信号，然后通过SDH网络进行传输。这样，可以实现E1信号的长距离和大容量传输，同时也可以利用SDH的高速率和灵活性。
 
 # 2 STM格式介绍
+
+STM-1 采用块状帧结构，每帧包括9行，每行270字节。每字节8bit，其左边为高位。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/c48081af-5b57-408a-a0ee-e1489f4c9dfe)
+
+上图所示为STM-1帧结构。帧中信息传递次序为**从左至右，从上至下**。按用途可将其中的字节分类如下：
+
+SOH：开销部分
