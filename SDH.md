@@ -93,6 +93,20 @@ PDH系统通过将多个基群信号进行时分复用，可以实现更高的�
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/b9b348c8-7361-462a-8bd6-05ec25f2896c)
 
+**问题1：C和VC的关系？**
+
+在SDH（Synchronous Digital Hierarchy）中，C（Container）和VC（Virtual Container）都是用于封装和传输数据的数据结构，但它们的作用和级别有所不同。
+
+‎
+C是最基本的数据封装单元，有C-11、C-12、C-2、C-3和C-4等级别，分别对应不同的数据传输速率。例如，C-12用于封装E1信号，C-3用于封装E3信号，C-4用于封装E4信号。
+‎
+
+VC则是在C的基础上添加了开销（Overhead）信息的数据结构，有VC-11、VC-12、VC-2、VC-3和VC-4等级别。VC的开销信息包括错误检测码、同步信息、管理信息等，可以帮助网络设备正确地接收和处理数据。
+‎
+
+在实际应用中，C会首先被封装成VC，然后VC会被进一步封装成TUG（Tributary Unit Group）、AU（Administrative Unit）或者STM（Synchronous Transport Module）进行传输。例如，一个STM-1信号可以包含一个VC-4，一个STM-4信号可以包含4个VC-4，以此类推。
+
+
 
 参考文献：
 
