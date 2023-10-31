@@ -86,3 +86,8 @@ PDH系统通过将多个基群信号进行时分复用，可以实现更高的�
 
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/b9b348c8-7361-462a-8bd6-05ec25f2896c)
+
+
+参考文献：
+
+https://www.renrendoc.com/paper/102238960.html
