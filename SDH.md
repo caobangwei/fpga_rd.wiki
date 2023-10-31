@@ -61,6 +61,9 @@ STM-1静荷部分：共9行*261字节
 
 # 3 STM帧复用结构
 
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/463e5190-4efa-4e46-9a71-a269a926255a)
+
+
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/5c69e8d8-891a-43f8-874d-bea22485da51)
 
 备注：PDH（Plesiochronous Digital Hierarchy）是一种数字传输系统，用于在电信网络中传输大量的数据。PDH系统中的基群信号是指最基本的数据传输速率。
