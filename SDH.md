@@ -58,3 +58,8 @@ SOH：段开销部分，它包含3行*9字节的RSOH(再生段开销)和5行*9�
 AU指针：管理单元指针，占1行*9字节。
 
 STM-1静荷部分：共9行*261字节
+
+# 3 STM帧复用结构
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/5c69e8d8-891a-43f8-874d-bea22485da51)
+
