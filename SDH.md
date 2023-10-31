@@ -106,7 +106,15 @@ VC则是在C的基础上添加了开销（Overhead）信息的数据结构，有
 
 在实际应用中，C会首先被封装成VC，然后VC会被进一步封装成TUG（Tributary Unit Group）、AU（Administrative Unit）或者STM（Synchronous Transport Module）进行传输。例如，一个STM-1信号可以包含一个VC-4，一个STM-4信号可以包含4个VC-4，以此类推。
 
+**问题2：STM-4是由4个STM-1复用组成的吗？**
 
+是的，STM-4（Synchronous Transport Module level-4）的传输速率是622.08 Mbps，等于4个STM-1（Synchronous Transport Module level-1）的传输速率之和（每个STM-1的传输速率是155.52 Mbps）。因此，可以说STM-4是由4个STM-1复用（Multiplexing）组成的。
+‎
+
+在SDH（Synchronous Digital Hierarchy）中，复用是一种将多个低速率信号合并成一个高速率信号的技术。在这个过程中，每个STM-1信号都会被分配到STM-4信号的一部分带宽，这样就可以同时传输4个STM-1信号的数据。
+‎
+
+需要注意的是，虽然STM-4的传输速率等于4个STM-1的传输速率之和，但这并不意味着STM-4信号的结构就是4个STM-1信号的简单组合。STM-4信号还包含一些额外的开销（Overhead）信息，如同步信息、管理信息等，这些信息是用于保证信号传输的正确性和可靠性的。
 
 参考文献：
 
