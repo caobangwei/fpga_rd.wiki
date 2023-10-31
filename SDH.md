@@ -66,6 +66,7 @@ STM-1静荷部分：共9行*261字节
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/5c69e8d8-891a-43f8-874d-bea22485da51)
 
+
 **总结**
 
 **C12的速率：2.048Mbps      VC12的速率：2.304Mbps**
@@ -94,8 +95,17 @@ PDH系统通过将多个基群信号进行时分复用，可以实现更高的�
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/18e14d19-c720-4b6a-a4aa-00e2cb596dfc)
 
-
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/b9b348c8-7361-462a-8bd6-05ec25f2896c)
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/35ac9c2f-a2e8-4654-bbcb-8c19c1438688)
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/1eadea65-3f09-473d-bf90-d914698b6169)
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/a650fc06-8d87-44cc-bb63-d2f1532b5758)
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/cf1e590f-9d72-40b3-9f18-ca8dc1eebd11)
+
+
 
 **问题1：C和VC的关系？**
 
