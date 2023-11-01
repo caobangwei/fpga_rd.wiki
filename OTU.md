@@ -25,3 +25,13 @@ OTS：光传输段层
 OMS：光复用段层
 
 OCh：光通道层
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/8e04e676-c268-42e9-aa9a-f1f1a610c9f1)
+
+OTM：光传送模块                       OPS：光物理段
+
+OCHr：简化功能光通道                  OTUk：完全标准化光通道传送单元l
+
+OTUkV：功能标准化的光传送单元k         ODUk：光通道数据单元k
+
+OPUk：光通道净荷单元k
