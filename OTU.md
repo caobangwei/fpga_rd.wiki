@@ -34,10 +34,15 @@ OPS：光物理段
 
 OCHr：简化功能光通道                 
 
-OTUk：完全标准化光通道传送单元l
+OTUk：完全标准化光通道传送单元k
 
 OTUkV：功能标准化的光传送单元k       
 
 ODUk：光通道数据单元k
 
 OPUk：光通道净荷单元k
+
+# OTN速率等级
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/c5b4364d-723b-489e-8eaf-f1fa334381c6)
+
