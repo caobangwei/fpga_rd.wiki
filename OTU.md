@@ -111,7 +111,17 @@ _‎_
 
 * 后向错误知识和后向输入定位校准误码（BEI/BIAE）
 
+  BEI：Backward Error Indication，后向错误指示 向上游方向传送在对应的OTUk段监控中用BIP-8检测到的误码块的数量
+
+  BIAE：Backward Incoming Alignment Error，后向帧定位错误，用来指示在IAE开销中检测到的输入帧定位错误的情况。
+
+  BEI/BIAE占用4个比特分别表示这两种情况，有误码时，BEI/BIAE域插入的是0-8个误码计数；在IAE条件满足期间，编码“1011”插入BEI/BIAE域，忽略误码计数（1011表示帧定位错误，忽略误码计数）。
+    
+  ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/9348843a-650f-45f2-853f-5913d374da1d)
+
 * 输入帧定位错误(IAE)
+
+  IAE：Incoming Alignment Error，输入帧定位错误。用于指示OTUk接收到的帧定位错状态；IAE占用1个bit，为1时标识帧定位错误，否则为0
 
 * 保留bit (RES)
 
