@@ -96,6 +96,7 @@ _‎_
   ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/7b349419-795b-4b32-b06a-aa4ba4a17097)
 
   **OTU中的BIP-8怎么使用？**
+
   OTU中的BIP-8计算与SDH的计算很相似BIP-8：Bit Interleaced Parity- level 8，比特间插奇偶效验 是错误监测码是对第 1帧的OTUk的OPUk区域进行BIP-8计算得到，然后插入到1+2帧的位置。
 
   OTU中的SM BIP与SDH中的B1 BIP有2个主要区别：
@@ -105,6 +106,8 @@ _‎_
   OTU计算后的BIP-8结果插入后2帧的SM BIP中，而SDH中的B1 BIP结果是插入下一帧中。
 
 * 后向错误指示(BDI)
+
+  BDI：Backward Defect Indication，后向缺陷指示，用于回送OTUk接收到的信号缺陷（SD）状态；BDI占用1个bit，为1时标识缺陷状态，否则为0。
 
 * 后向错误知识和后向输入定位校准误码（BEI/BIAE）
 
