@@ -139,9 +139,11 @@ OSMC：OTN synchronization message Channel，OTN同步消息信道。该字节�
 
 RES代表Residual Bit Error Ratio，可以类比为一种“文本校对器”，它用来检测传输过程中是否有误差。就像我们需要检查文本中是否有拼写错误一样，RES会检测OUTk通道中传输的信号中是否有错误，并及时进行纠正。
 
-4、FEC代表Forward Error Correction，可以类比为一种“自动校对程序”，它用来自动纠正传输过程中的错误。就像我们在电子邮件中使用自动纠错功能一样，FEC会自动检测OUTk通道中传输的信号中的错误，并进行自动纠正。
+**FEC**
 
-**ODUk开销字节**
+FEC代表Forward Error Correction，可以类比为一种“自动校对程序”，它用来自动纠正传输过程中的错误。就像我们在电子邮件中使用自动纠错功能一样，FEC会自动检测OUTk通道中传输的信号中的错误，并进行自动纠正。
+
+### ODUk开销字节
 
 1、TCM1-TCM6是ODU的开销，用于传输监控和控制信息，以保证传输的质量和可靠性。
 
