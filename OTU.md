@@ -60,9 +60,8 @@ MFAS：MultiFrame Alignment Signal 复帧定位信号，256帧构成1个复帧�
 
 ### OTUk的开销字节
 
-**SM段检测**
-
 ***
+**SM段检测**
 
 SM代表Signal Monitoring，它可以类比为一种“耳朵”，用来监测信号的质量和强度。就像我们在电话中听到对方的声音一样，SM会持续监听OUTk通道中传输的信号，并及时反馈信号的质量。
 
@@ -127,29 +126,25 @@ _‎_
 
 * 保留bit (RES)
 
-**GCC0**
-
 ***
+**GCC0**
 
 GCC0代表General Communication Channel Zero，类比为一种“语言翻译器”，它用来翻译传输过来的信号。就像我们需要翻译不同语言的文本一样，OTN中的GCC0会将OUTk通道中传输的信号翻译成OTN中的标准语言，以便接收方能够正确理解信号的含义。
 
 占用2个字节，用于支持OTUk终结点之间的综合通信通路。类似于SDH中的数据通信信道DCC，用于传输控制或管理消息，格式没有规定。
 
-**OSMC**
-
 ***
+**OSMC**
 
 OSMC：OTN synchronization message Channel，OTN同步消息信道。该字节在ITU-TG.709（2012）中发布，用于在SOTU和MOTU接口内传输通信状态消息（SSM）和精确时钟同步协议消息（PTP），用以实现高精度的时钟同步。
 
-**RES**
-
 ***
+**RES**
 
 RES代表Residual Bit Error Ratio，可以类比为一种“文本校对器”，它用来检测传输过程中是否有误差。就像我们需要检查文本中是否有拼写错误一样，RES会检测OUTk通道中传输的信号中是否有错误，并及时进行纠正。
 
-**FEC**
-
 ***
+**FEC**
 
 FEC代表Forward Error Correction，可以类比为一种“自动校对程序”，它用来自动纠正传输过程中的错误。就像我们在电子邮件中使用自动纠错功能一样，FEC会自动检测OUTk通道中传输的信号中的错误，并进行自动纠正。
 
