@@ -117,7 +117,7 @@ _‎_
 
   BEI/BIAE占用4个比特分别表示这两种情况，有误码时，BEI/BIAE域插入的是0-8个误码计数；在IAE条件满足期间，编码“1011”插入BEI/BIAE域，忽略误码计数（1011表示帧定位错误，忽略误码计数）。
    
-  ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/aaeea405-b0b7-442e-a107-f5e2f65e121f)
+  ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/540a18e1-6431-4602-b54c-f4b65f931587)
 
 * 输入帧定位错误(IAE)
 
