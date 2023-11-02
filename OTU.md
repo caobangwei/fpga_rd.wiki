@@ -48,7 +48,15 @@ OPUk：光通道净荷单元k
 
 **FA**
 
+帧定位信号分两部分：FAS和MFAS，FAS为6字节，MFAS为1字节。FAS采用 F6 F6 F6 28 28 28 为整个信号提供帧定位。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/3989a36e-c89e-457e-88df-c9fe9bd39a6d)
+
 FA帧对齐FAS（Frame Alignment Signal）是用于帧对齐的信号，它可以确保接收端正确地接收到发送端发送的数据帧。在OTN网络中，数据流被分割成固定大小的帧，每个帧都有一个FAS用于指示该帧的起始位置。FAS可以看作是一列路标，告诉数据包在网络中的位置，类似于高速公路上的路标指示着车辆在哪个位置。如果没有FAS，数据包可能会在传输过程中发生偏移，导致接收方无法正确地解析数据。
+
+MFAS：MultiFrame Alignment Signal 复帧定位信号，256帧构成1个复帧序列。MFAS的值随着OTUk帧而增加，并提供256帧的复帧指示。
+
+复帧结构的OTUk和ODUk开销信号需要多个OTUk帧传输，比如路径踪迹标识符（TTI）和净荷结构指示符（PSI）信号，处理时就要用到复帧定位信号。
 
 **OTUk的开销字节**
 
