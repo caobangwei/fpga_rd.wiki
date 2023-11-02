@@ -46,6 +46,8 @@ OPUk：光通道净荷单元k
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/97534b9a-d9a6-4b1c-8c73-3c74fb501e7d)
 
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/07f89e37-f5a3-48b4-a136-2ee3f9bdc2bf)
+
 ### FA
 
 帧定位信号分两部分：FAS和MFAS，FAS为6字节，MFAS为1字节。FAS采用 F6 F6 F6 28 28 28 为整个信号提供帧定位。
