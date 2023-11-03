@@ -216,5 +216,17 @@ PJO则是用于确定光荷载结构的开销。类比于盒子中的隔板，PJ
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/c5b4364d-723b-489e-8eaf-f1fa334381c6)
 
 
+# OTU映射关系
+
+
+如下所示，为 OTU4 的映射路径，80 个 ODU0 ，40 个 ODU1 ，10 个 ODU2 或 ODU2e ，2 个 ODU3 都可以映射到 OPU4 中。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/2f6a1c8c-ff9f-43c1-ac4b-03294646bd81)
+
+
+
+
+
+
 参考文献：
 https://blog.csdn.net/qq_33162707/article/details/126414399
