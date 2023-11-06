@@ -266,8 +266,80 @@ SDH 到对应的 OTU 使用AMP 或 BMP 映射；
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/2f6a1c8c-ff9f-43c1-ac4b-03294646bd81)
 
+一、基本概念     
+       AMP：Asynchronous Mapping Procedure 异步映射规程
 
+       BMP：Bit-synchronous Mapping Procedure 比特同步映射规程
 
+       GMP：Generic Mapping Procedure 通用映射规程
+
+       GFP-F：Frame mapped Generic Framing Procedure 通用成帧规程
+  
+       AMP：映射两端时钟不同,信号由本地产生，与客户业务无关
+
+       BMP：映射后信号采用原始数据时钟（业务时钟）,前后频率完全同步，只应用到业务信号映射
+
+       GMP：利用Sigma-Delta算法进行随机填充。
+
+       GFP-F：用于分组业务的封装，GFP-F模式用于以效率和灵活性为主的连接，成帧器接收到完整的一帧后才进行封装处理，可用来封装长度可变的IP/PPP分组或以太网MAC帧。这种模式类似于存储—转发方式，需要对整个帧进行缓冲来确定帧长度，因而会增加不必要的延迟时间，但支持带宽统计复用。
+
+1、AMP     
+       AMP会调整NJO和PJO字节，让服务层信号速率能够匹配客户层信号速率。
+
+       发端：根据客户侧信号的速率确定NJO、PJO以及JC字节的值。
+
+       収端：根据JC字节的值确定调整字节中的内容是填充字节还是客户信号。
+
+       举例：STM-16<—>OPU1（AMP）<—>ODU1，STM-16是客户层信号，OPU1是服务层信号。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/9200d18f-58aa-4e53-81e2-94d08fc7f66c)
+
+       JC：调整控制
+
+       NJO：负调整机会字节
+
+       PJO：正调整机会字节
+
+2、BMP
+       BMP：服务层信号速率匹配客户层信号速率，双方无频率的偏差。
+
+       JC：字节为00。
+
+       NJO：用作调整字节，数值为0。
+
+       PJO：用作数据字节
+
+       举例：10GE LAN<—> BMP <—> OPU2e<—>ODU2e
+
+3、GMP     
+       GMP：要求服务层速率大于客户层速率就能传递，否则无法传递。
+
+       GMP使用Sigma/Delta算法。该算法均匀的在客户信号中填充stuff字节，使客户信号与服务信号速率匹配。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/39abcce5-c5ae-416b-b4fd-3227557e5e16)
+
+由于服务层提供的比特数是固定的(3808*4*8)，因此发端设备只需将Cn(t)传递给接收端，接收端即可再次使用该算法来分离出客户信号。
+
+       Sigma/Delta算法简介
+
+       Client data (C)　　　if (j*Cn(t)) mod Pserver < Cn(t)
+
+       Stuff (S)　　　if (j*Cn(t)) mod Pserver ≥ Cn(t)
+
+       j：比特序号，范围[1..Pserver]。
+
+       Cn(t)：一帧中客户信号需要占用的比特数量。
+
+       Pserver：一帧中服务信号能够提供的比特数量。如一个OTU帧是3804*4*8个比特。
+
+       举例：假设服务层信号提供8个比特的传输位置，客户信号占用6个比特。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/85344c9e-e202-4fe6-bdff-df5cfb555bf0)
+
+4、GFP-F   
+       GFP映射入OPUk的情况如下图所示。GFP帧映射之前需要加绕码（一般GFP帧在封装时加入扰码）
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/ebb0c847-ff38-4b0c-bb46-c55b2829c9be)
 
 
 
