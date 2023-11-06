@@ -341,6 +341,44 @@ SDH 到对应的 OTU 使用AMP 或 BMP 映射；
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/ebb0c847-ff38-4b0c-bb46-c55b2829c9be)
 
+二、客户信号-OUT接口   
+       OTN 的复用映射过程中使用了两次映射过程，
+
+       第一次：客户信号到LO OPUk的映射；
+
+       第二次：ODUk信号到HO OPUk的映射；
+
+      
+
+       在第一次映射中：
+
+     1、STM-16, STM-64, STM-256 恒定比特速率客户信号映射到 OPUk，使用AMP或BMP；
+
+            OTN中客户信号STM-16怎么映射到OPU1中,STM-16字节数为9*270*16=38880,OPU1净荷是4*3808=15232,那opu1是怎么装下STM-16的呢。
+
+            OPU1在承载数据过程中，并不是一个OPU1承载1个STM-16的，可以理解成连续的多个OPU1承载了1个STM-16信号，只要OPUk的速率>STM-N的速率就可以了，而并不关注于OPUk和STM-n的帧的大小。
+
+            这样对于STM-n来说OPUk就是一个管道。而STM-n对以实际业务来说也是一个管道，每个管道都有自己的开销。
+
+       2、STM-1/STM-4采用GMP方式映射；
+
+       3、GE/FE/10GE 采用GFP-F方式映射；
+
+     
+
+       第二次映射中
+
+       使用AMP映射的是：
+
+       1、ODU0 映射进入 HO OPU1；
+
+       2、ODU1 映射进入 HO OPU2；
+
+       3、ODU1 和 ODU2 映射进入 HO OPU3；
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/c94c4a9f-0ed6-4a1b-b5dd-ec56133e6b1d)
+
+除了AMP中的三种映射，其他的 ODUj 到 HO OPUk都使用GMP
 
 
 参考文献：
