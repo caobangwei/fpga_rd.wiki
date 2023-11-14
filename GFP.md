@@ -17,6 +17,8 @@ GFP core header共由4字节组成，分别为2 Bytes的PLI字段和2 Bytes cHEC
 
 表示GFP中有效载荷区域的长度。
 
+UPI：user payload identifier
+
 ### Core HEC(cHEC) field
 
 HEC:Header Error Control
@@ -53,6 +55,15 @@ EXI：extension header identifier
 扩展头定义相关字段。
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/8746aa17-3aa8-49a5-b8d7-bbe4f6290852)
+
+**tHEC**
+
+采用crc16算出的2字节来保护Type field的完整性？
+
+**GFP extension headers**
+
+
+
 
 
 
