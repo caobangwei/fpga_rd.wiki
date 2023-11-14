@@ -62,6 +62,14 @@ EXI：extension header identifier
 
 **GFP extension headers**
 
+**Extension HEC field**
+
+采用crc16算出的字节来保护extension header的完整性？
+
+## Payload information field
+
+该字段长度为 0~65535-X 字节，其中x是payload header的大小。
+
 
 
 
