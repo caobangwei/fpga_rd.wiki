@@ -70,7 +70,9 @@ EXI：extension header identifier
 
 该字段长度为 0~65535-X 字节，其中x是payload header的大小。
 
+**Payload Frame Check Sequence filed(pFCS)**
 
+该字段为可选的4字节crc32.
 
 
 
