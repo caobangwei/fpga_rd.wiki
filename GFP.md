@@ -84,5 +84,21 @@ GFP有效载荷区域进行加扰,加扰方式如下：
 
 ### Client data frames
 
+对应core header中各字段的定义如下：
+
+• PTI = 000. 
+• PFI = Payload specific. 
+• EXI = Payload specific. 
+• UPI = Payload specific. 
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/0d5bc9c8-5212-48f6-b37f-b9aa63830676)
+
+### client management frames
+
+对应core header中各字段的定义如下：
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/c811e82f-2de8-4bd6-9083-7517813f990f)
+
+
 
 
