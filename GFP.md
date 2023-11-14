@@ -74,6 +74,15 @@ EXI：extension header identifier
 
 该字段为可选的4字节crc32.
 
+## Payload area scrambling
+
+GFP有效载荷区域进行加扰,加扰方式如下：
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/36c4cd40-2f3f-4831-aaf4-2693e043bd0f)
+
+## GFP client frames
+
+### Client data frames
 
 
 
