@@ -33,3 +33,26 @@ HEC:Header Error Control
 
 Payload heaer是一个可变长度字段，区间为4~64字节。
 
+**GFP type field**
+
+该字段组成如下图：
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/2e4362af-caf6-4632-81f1-ddc2f19fcef1)
+
+PTI： payload type identifier，一共3bit。表示是用户数据还是用户管理帧。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/4857b454-d9e0-4a3e-8999-a0df42eaa33a)
+
+PFI：payload fcs indicator
+
+A one-bit subfield of the Type field indicating the presence (PFI = 1) or absence (PFI = 0) of the 
+Payload FCS field. 
+
+EXI：extension header identifier
+
+扩展头定义相关字段。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/8746aa17-3aa8-49a5-b8d7-bbe4f6290852)
+
+
+
