@@ -21,3 +21,15 @@ GFP core header共由4字节组成，分别为2 Bytes的PLI字段和2 Bytes cHEC
 
 HEC:Header Error Control
 
+## GFP payload area
+
+该区域有payload header、payload information field和payload FCS三部分组成。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/4c19737e-d052-4680-a6b5-c58e55854ce6)
+
+### Payload header
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/91645208-2611-4abf-b14b-d0d82cf664f0)
+
+Payload heaer是一个可变长度字段，区间为4~64字节。
+
