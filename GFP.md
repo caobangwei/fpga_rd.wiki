@@ -99,6 +99,15 @@ GFP有效载荷区域进行加扰,加扰方式如下：
 
 ![image](https://github.com/caobangwei/fpga_rd/assets/148736468/c811e82f-2de8-4bd6-9083-7517813f990f)
 
+## GFP control frames
+
+### GFP idle frames
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/573efa2e-261a-4fea-8148-76569f01cd08)
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/fd132fb0-da45-48f1-ae37-fe90eebfb42f)
+
+没有载荷，只有core header字段，并且PLI和cHEC全部为0。但会异或上图中的值。
 
 
 
