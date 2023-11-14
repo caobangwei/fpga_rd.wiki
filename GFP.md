@@ -109,5 +109,25 @@ GFP有效载荷区域进行加扰,加扰方式如下：
 
 没有载荷，只有core header字段，并且PLI和cHEC全部为0。但会异或上图中的值。
 
+### other control frames
+
+Control frames with PLI = 1, 2, or 3 are for further study. 
+
+## GFP frame-level functions
+
+GFP 帧封装和解封装的示意图。
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/e374a845-36f8-4a0e-b059-10070b2f1b68)
+
+### Payload-specific aspects for frame-mapped GFP 
+
+**Ethernet MAC payload**
+
+![image](https://github.com/caobangwei/fpga_rd/assets/148736468/dfc92f43-0872-44e4-a5fb-e9e75422f971)
+
+
+
+
+
 
 
